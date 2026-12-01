@@ -127,3 +127,13 @@ fetch("/campus-media.json").then(response => response.ok ? response.json() : {})
   syncRotation();
   playNext();
 }).catch(() => {});
+
+// Metricool Analytics
+(function () {
+  const script = document.createElement("script");
+  script.src = "https://metricool.com";
+  script.onload = function () {
+    beTracker.t({ hash: "1177a5201a6134e97b34481634902802" });
+  };
+  document.head.appendChild(script);
+})();
